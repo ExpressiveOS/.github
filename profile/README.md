@@ -20,9 +20,9 @@ Pure AOSP Android 17 ROM (ExpressiveOS 2.0) — Core Platform, Frameworks, Apps,
 
 ## Filter by Parent Function
 
-[Manifest & Infrastructure](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-infra) · [Core Runtime & Build System](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-core-build) · [Android Frameworks](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-frameworks) · [System Daemons & SEPolicy](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-system) · [Hardware & HAL Interfaces](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-hardware) · [Apps](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-apps) · [Mainline Modules](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-modules) · [System Services](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-services) · [Content Providers](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-providers) · [External Libraries](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-external) · [Device Trees](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-devices) · [Vendor, GMS, Themes & Overlays](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-vendor) · [Kernel Configs](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-kernel) · [Legacy SDK](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-sdk)
+[Manifest & Infrastructure](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-infra) · [Core Runtime & Build System](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-core-build) · [Android Frameworks](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-frameworks) · [System Daemons & SEPolicy](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-system) · [Hardware & HAL Interfaces](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-hardware) · [Apps](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-apps) · [Mainline Modules](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-modules) · [System Services](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-services) · [Content Providers](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-providers) · [External Libraries](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-external) · [Vendor, GMS, Themes & Overlays](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-vendor)
 
-## Repositories by Parent Function (127 total)
+## Repositories by Parent Function (60 total)
 
 ### Manifest & Infrastructure (2) — [`topic:fn-infra`](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-infra)
 
@@ -61,15 +61,11 @@ Pure AOSP Android 17 ROM (ExpressiveOS 2.0) — Core Platform, Frameworks, Apps,
 | [`system_sepolicy`](https://github.com/ExpressiveOS/system_sepolicy) | Platform SELinux policies (system/sepolicy) for ExpressiveOS 2.0 |
 | [`system_update_engine`](https://github.com/ExpressiveOS/system_update_engine) | A/B seamless OTA update engine (system/update_engine) with performance mode |
 
-### Hardware & HAL Interfaces (6) — [`topic:fn-hardware`](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-hardware)
+### Hardware & HAL Interfaces (2) — [`topic:fn-hardware`](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-hardware)
 
 | Repository | Role / Description |
 |---|---|
 | [`hardware_expressiveos_interfaces`](https://github.com/ExpressiveOS/hardware_expressiveos_interfaces) | ExpressiveOS vendor AIDL HAL interfaces (health, powershare, touch) |
-| [`hardware_google_camera`](https://github.com/ExpressiveOS/hardware_google_camera) *(Devices)* | Google Pixel camera HAL (hardware/google/camera) with Soong namespace guards |
-| [`hardware_google_interfaces`](https://github.com/ExpressiveOS/hardware_google_interfaces) *(Devices)* | Google Pixel vendor AIDL/HIDL HAL interfaces (display V24) |
-| [`hardware_google_pixel`](https://github.com/ExpressiveOS/hardware_google_pixel) *(Devices)* | Google Pixel hardware HALs (health, thermal, power, vibrator) for ExpressiveOS 2.0 |
-| [`hardware_google_pixel-sepolicy`](https://github.com/ExpressiveOS/hardware_google_pixel-sepolicy) *(Devices)* | ExpressiveOS 2.0 Pixel SELinux policy (de-Lineaged AOSP + ExpressiveOS HALs) |
 | [`hardware_interfaces`](https://github.com/ExpressiveOS/hardware_interfaces) | AOSP HAL interface definitions (hardware/interfaces) for ExpressiveOS 2.0 |
 
 ### Apps (16) — [`topic:fn-apps`](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-apps)
@@ -130,21 +126,7 @@ Pure AOSP Android 17 ROM (ExpressiveOS 2.0) — Core Platform, Frameworks, Apps,
 | [`external_steam-audio`](https://github.com/ExpressiveOS/external_steam-audio) | Steam Audio (Phonon) spatial audio library for ExpressiveOS 2.0 |
 | [`external_toybox`](https://github.com/ExpressiveOS/external_toybox) | AOSP external/toybox with pkill signal pattern and ASB fixes |
 
-### Device Trees (9) — [`topic:fn-devices`](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-devices)
-
-| Repository | Role / Description |
-|---|---|
-| [`device_google_cubs`](https://github.com/ExpressiveOS/device_google_cubs) *(Devices)* | ExpressiveOS 2.0 device tree for Google Pixel 11 (cubs) |
-| [`device_google_grizzly`](https://github.com/ExpressiveOS/device_google_grizzly) *(Devices)* | ExpressiveOS 2.0 device tree for Google Pixel 11 Pro (grizzly) |
-| [`device_google_gs201`](https://github.com/ExpressiveOS/device_google_gs201) *(Devices)* | ExpressiveOS 2.0 common board tree for Google Tensor G2 (gs201) |
-| [`device_google_husky`](https://github.com/ExpressiveOS/device_google_husky) *(Devices)* | ExpressiveOS 2.0 device tree for Google Pixel 8 Pro (husky) |
-| [`device_google_kodiak`](https://github.com/ExpressiveOS/device_google_kodiak) *(Devices)* | ExpressiveOS 2.0 device tree for Google Pixel 11 Pro XL (kodiak) |
-| [`device_google_pantah`](https://github.com/ExpressiveOS/device_google_pantah) *(Devices)* | ExpressiveOS 2.0 common device tree for Google Pixel 7 & 7 Pro (pantah/cheetah) |
-| [`device_google_shusky`](https://github.com/ExpressiveOS/device_google_shusky) *(Devices)* | ExpressiveOS 2.0 common device tree for Google Pixel 8 & 8 Pro (shusky) |
-| [`device_google_yogi`](https://github.com/ExpressiveOS/device_google_yogi) *(Devices)* | ExpressiveOS 2.0 device tree for Google Pixel 11 Pro Fold (yogi) |
-| [`device_google_zuma`](https://github.com/ExpressiveOS/device_google_zuma) *(Devices)* | ExpressiveOS 2.0 common board tree for Google Tensor G3 (zuma) |
-
-### Vendor, GMS, Themes & Overlays (10) — [`topic:fn-vendor`](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-vendor)
+### Vendor, GMS, Themes & Overlays (8) — [`topic:fn-vendor`](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Afn-vendor)
 
 | Repository | Role / Description |
 |---|---|
@@ -152,84 +134,10 @@ Pure AOSP Android 17 ROM (ExpressiveOS 2.0) — Core Platform, Frameworks, Apps,
 | [`vendor_extras`](https://github.com/ExpressiveOS/vendor_extras) | Shared Compose/M3 Expressive UI components, fonts, and ROM extras (vendor/extras) |
 | [`vendor_gms`](https://github.com/ExpressiveOS/vendor_gms) | Pixel Google Mobile Services (GMS) prebuilts and RROs (Git LFS via ExpressiveOS/blobs) |
 | [`vendor_gms-mosey`](https://github.com/ExpressiveOS/vendor_gms-mosey) | Pixel Mosey prebuilt companion module for ExpressiveOS 2.0 |
-| [`vendor_google_cheetah`](https://github.com/ExpressiveOS/vendor_google_cheetah) *(Devices)* | ExpressiveOS 2.0 proprietary vendor blobs for Google Pixel 7 Pro (cheetah) |
-| [`vendor_google_husky`](https://github.com/ExpressiveOS/vendor_google_husky) *(Devices)* | ExpressiveOS 2.0 proprietary vendor blobs for Google Pixel 8 Pro (husky) |
 | [`vendor_packages_SettingsGoogle`](https://github.com/ExpressiveOS/vendor_packages_SettingsGoogle) | Pixel SettingsGoogle overlays, updater routing, and ExpressiveOS branding |
 | [`vendor_packages_SystemUIGoogle`](https://github.com/ExpressiveOS/vendor_packages_SystemUIGoogle) | Pixel SystemUIGoogle Smartspace Monet tokens and ExpressiveOS integration |
 | [`vendor_pixel-style`](https://github.com/ExpressiveOS/vendor_pixel-style) | Pixel audio, charger assets, and Material You / GMS RRO overlays |
 | [`vendor_themes`](https://github.com/ExpressiveOS/vendor_themes) | ExpressiveOS 2.0 theme catalog manifests and style overlays |
-
-### Upstream AOSP Security Bulletin (ASB) Forks (34) — [`topic:eos-asb-patch`](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Aeos-asb-patch)
-
-<details>
-<summary>Show all 34 pure-AOSP monthly ASB security forks (scheduled for <code>ExpressiveOS-ASB</code>)</summary>
-
-| Repository | Parent Function | Description |
-|---|---|---|
-| [`external_aac`](https://github.com/ExpressiveOS/external_aac) | External Libraries | AOSP external/aac carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_avb`](https://github.com/ExpressiveOS/external_avb) | External Libraries | AOSP external/avb carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_exfatprogs`](https://github.com/ExpressiveOS/external_exfatprogs) | External Libraries | AOSP external/exfatprogs carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_freetype`](https://github.com/ExpressiveOS/external_freetype) | External Libraries | AOSP external/freetype carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_hplip`](https://github.com/ExpressiveOS/external_hplip) | External Libraries | AOSP external/hplip carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_libcupsfilters`](https://github.com/ExpressiveOS/external_libcupsfilters) | External Libraries | AOSP external/libcupsfilters carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_libhevc`](https://github.com/ExpressiveOS/external_libhevc) | External Libraries | AOSP external/libhevc carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_libjxl`](https://github.com/ExpressiveOS/external_libjxl) | External Libraries | AOSP external/libjxl carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_libopenapv`](https://github.com/ExpressiveOS/external_libopenapv) | External Libraries | AOSP external/libopenapv carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_libpng`](https://github.com/ExpressiveOS/external_libpng) | External Libraries | AOSP external/libpng carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_libppd`](https://github.com/ExpressiveOS/external_libppd) | External Libraries | AOSP external/libppd carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_tremolo`](https://github.com/ExpressiveOS/external_tremolo) | External Libraries | AOSP external/tremolo carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`external_wpa_supplicant_8`](https://github.com/ExpressiveOS/external_wpa_supplicant_8) | External Libraries | AOSP external/wpa_supplicant_8 carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`hardware_nxp_nfc`](https://github.com/ExpressiveOS/hardware_nxp_nfc) | Hardware & HAL Interfaces | AOSP hardware/nxp/nfc carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`hardware_nxp_secure_element`](https://github.com/ExpressiveOS/hardware_nxp_secure_element) | Hardware & HAL Interfaces | AOSP hardware/nxp/secure_element carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`hardware_st_nfc`](https://github.com/ExpressiveOS/hardware_st_nfc) | Hardware & HAL Interfaces | AOSP hardware/st/nfc carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_apps_Contacts`](https://github.com/ExpressiveOS/packages_apps_Contacts) | Apps | AOSP packages/apps/Contacts carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_apps_ContactsPicker`](https://github.com/ExpressiveOS/packages_apps_ContactsPicker) | Apps | AOSP packages/apps/ContactsPicker carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_modules_IntentResolver`](https://github.com/ExpressiveOS/packages_modules_IntentResolver) | Mainline Modules | AOSP packages/modules/IntentResolver carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_modules_NeuralNetworks`](https://github.com/ExpressiveOS/packages_modules_NeuralNetworks) | Mainline Modules | AOSP packages/modules/NeuralNetworks carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_modules_Nfc`](https://github.com/ExpressiveOS/packages_modules_Nfc) | Mainline Modules | AOSP packages/modules/Nfc carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_modules_Profiling`](https://github.com/ExpressiveOS/packages_modules_Profiling) | Mainline Modules | AOSP packages/modules/Profiling carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_modules_Telephony`](https://github.com/ExpressiveOS/packages_modules_Telephony) | Mainline Modules | AOSP packages/modules/Telephony carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_modules_Uwb`](https://github.com/ExpressiveOS/packages_modules_Uwb) | Mainline Modules | AOSP packages/modules/Uwb carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_modules_adb`](https://github.com/ExpressiveOS/packages_modules_adb) | Mainline Modules | AOSP packages/modules/adb carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_providers_DownloadProvider`](https://github.com/ExpressiveOS/packages_providers_DownloadProvider) | Content Providers | AOSP packages/providers/DownloadProvider carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_services_BuiltInPrintService`](https://github.com/ExpressiveOS/packages_services_BuiltInPrintService) | System Services | AOSP packages/services/BuiltInPrintService carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_services_Iwlan`](https://github.com/ExpressiveOS/packages_services_Iwlan) | System Services | AOSP packages/services/Iwlan carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`packages_services_Mms`](https://github.com/ExpressiveOS/packages_services_Mms) | System Services | AOSP packages/services/Mms carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`system_gsid`](https://github.com/ExpressiveOS/system_gsid) | System Daemons & SEPolicy | AOSP system/gsid carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`system_libfmq`](https://github.com/ExpressiveOS/system_libfmq) | System Daemons & SEPolicy | AOSP system/libfmq carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`system_libufdt`](https://github.com/ExpressiveOS/system_libufdt) | System Daemons & SEPolicy | AOSP system/libufdt carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`system_netd`](https://github.com/ExpressiveOS/system_netd) | System Daemons & SEPolicy | AOSP system/netd carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-| [`trusty_user_base`](https://github.com/ExpressiveOS/trusty_user_base) | Core Runtime & Build System | AOSP trusty/user/base carrying monthly Android Security Bulletin (ASB) patches for ExpressiveOS 2.0 |
-
-</details>
-
-### Archived / Legacy EOS 1.x (18) — [`topic:eos-legacy-1x`](https://github.com/orgs/ExpressiveOS/repositories?q=topic%3Aeos-legacy-1x)
-
-<details>
-<summary>Show all 18 archived EOS 1.x repositories (scheduled for <code>ExpressiveOS-Legacy</code>)</summary>
-
-| Repository | Parent Function | Description |
-|---|---|---|
-| [`OTA`](https://github.com/ExpressiveOS/OTA) | Manifest & Infrastructure | [Legacy] Archived Evolution X OTA repo (live EOS OTA feed: denson9874/expressiveos_ota) |
-| [`device_evolution_sepolicy`](https://github.com/ExpressiveOS/device_evolution_sepolicy) | Device Trees | [Legacy EOS 1.x] Archived Evolution/Lineage SELinux policy (replaced by vendor_expressiveos) |
-| [`external_piex`](https://github.com/ExpressiveOS/external_piex) | External Libraries | [Legacy EOS 1.x] Archived external/piex fork (unmodified AOSP used in EOS 2.0) |
-| [`frameworks_opt_net_wifi`](https://github.com/ExpressiveOS/frameworks_opt_net_wifi) | Android Frameworks | [Legacy EOS 1.x] Archived frameworks/opt/net/wifi fork (dropped in EOS 2.0) |
-| [`hardware_qcom_display`](https://github.com/ExpressiveOS/hardware_qcom_display) | Hardware & HAL Interfaces | [Legacy EOS 1.x] Archived Qualcomm sm8150 display HAL fork (unused on Pixel/EOS 2.0) |
-| [`kernel_configs`](https://github.com/ExpressiveOS/kernel_configs) | Kernel Configs | [Legacy EOS 1.x] Archived kernel/configs fork (unmodified AOSP used in EOS 2.0) |
-| [`lineage-sdk`](https://github.com/ExpressiveOS/lineage-sdk) | Legacy SDK | [Legacy EOS 1.x] Archived Lineage SDK fork (removed in pure-AOSP EOS 2.0) |
-| [`packages_apps_FaceUnlock`](https://github.com/ExpressiveOS/packages_apps_FaceUnlock) | Apps | [Legacy EOS 1.x] Archived FaceUnlock app fork (dropped in EOS 2.0) |
-| [`packages_apps_LineageParts`](https://github.com/ExpressiveOS/packages_apps_LineageParts) | Apps | [Legacy EOS 1.x] Archived LineageParts app fork (removed in pure-AOSP EOS 2.0) |
-| [`packages_apps_SetupWizard`](https://github.com/ExpressiveOS/packages_apps_SetupWizard) | Apps | [Legacy EOS 1.x] Archived Lineage SetupWizard fork (replaced by Google SUW in EOS 2.0) |
-| [`packages_apps_Stk`](https://github.com/ExpressiveOS/packages_apps_Stk) | Apps | [Legacy EOS 1.x] Archived SIM Toolkit fork (unmodified AOSP used in EOS 2.0) |
-| [`packages_modules_Permission`](https://github.com/ExpressiveOS/packages_modules_Permission) | Mainline Modules | [Legacy EOS 1.x] Archived Permission module fork (unmodified AOSP used in EOS 2.0) |
-| [`packages_resources_apps`](https://github.com/ExpressiveOS/packages_resources_apps) | Apps | [Legacy EOS 1.x] Archived packages/resources/apps fork (dropped in EOS 2.0) |
-| [`system_libhwbinder`](https://github.com/ExpressiveOS/system_libhwbinder) | System Daemons & SEPolicy | [Legacy EOS 1.x] Archived system/libhwbinder fork (unmodified AOSP used in EOS 2.0) |
-| [`system_media`](https://github.com/ExpressiveOS/system_media) | System Daemons & SEPolicy | [Legacy EOS 1.x] Archived system/media fork (unmodified AOSP used in EOS 2.0) |
-| [`system_memory_libmeminfo`](https://github.com/ExpressiveOS/system_memory_libmeminfo) | System Daemons & SEPolicy | [Legacy EOS 1.x] Archived system/memory/libmeminfo fork (unmodified AOSP used in EOS 2.0) |
-| [`system_vold`](https://github.com/ExpressiveOS/system_vold) | System Daemons & SEPolicy | [Legacy EOS 1.x] Archived system/vold fork (unmodified AOSP used in EOS 2.0) |
-| [`vendor_evolution`](https://github.com/ExpressiveOS/vendor_evolution) | Vendor, GMS, Themes & Overlays | [Legacy EOS 1.x] Archived vendor/lineage base (replaced by vendor_expressiveos in EOS 2.0) |
-
-</details>
 
 ---
 *This directory is generated by `expressiveos-cheetah/sources/eos-org-organize.py` in `denson9874/Denson9874-Device-Central`.*
